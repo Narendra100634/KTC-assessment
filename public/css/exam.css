@@ -1,0 +1,334 @@
+.u-unbold b {
+    font-weight: normal !important;
+}
+
+.nav-tabs>li.active a, .nav-tabs>li.active a:focus, .nav-tabs>li.active a:hover {
+    color: #555;
+    cursor: default;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-bottom-color: transparent;
+    padding: 7px 14px;
+}
+
+.nav-tabs li a {
+    padding: 7px 14px;
+}
+
+#alertDiv {
+    width: 400px;
+    /* For centering it on the screen */
+    height: 150px;
+    /* The height of the login box */
+    position: absolute;
+    top: 200px;
+    left: 300px;
+    padding: 70px;
+    background-color: #4D8CCA;
+    /* Login Box background color. */
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 16px;
+    border: solid #000000 2px;
+    /* Makes a black border around the login box */
+    z-index: 999;
+    /* Makes it on top of everything else */
+    font-family: arial;
+    /* Sets the font */
+    display: none;
+    /* Makes it hidden at first. Very Important.*/
+}
+
+.red {
+    color: red;
+    font-size: 8pt;
+}
+
+.blue {
+    color: blue;
+    font-size: 8pt;
+}
+
+.show_overlay {
+    font-size: 12pt;
+    display: block;
+    top: 80;
+    left: 60%;
+    width: 200;
+    height: 30;
+    z-index: 1001;
+    -moz-opacity: 0.8;
+    opacity: .80;
+    filter: alpha(opacity=80);
+}
+
+.black_overlay {
+    font-size: 8pt;
+    display: none;
+    position: absolute;
+    top: 0%;
+    left: 51%;
+    width: 220;
+    height: 150;
+    /*background-color: black;*/
+    z-index: 1001;
+    -moz-opacity: 0.8;
+    opacity: .80;
+    filter: alpha(opacity=80);
+}
+
+.butBG {
+    min-width: 60px;
+    max-width: 400px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 26px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background: url(images/buttonbg1.jpg) repeat-x;
+    border-left: #fbcfa5 solid 2px;
+    border-right: #fbcfa5 solid 2px;
+    /* border-center: #fbcfa5 solid 1px; */
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.butMBG {
+    min-width: 60px;
+    max-width: 400px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 26px;
+    line-height: 20px;
+    text-align: center;
+    color: #FF0000;
+    background: url(images/buttonbg1.jpg) repeat-x;
+    border-left: #fbcfa5 solid 2px;
+    border-right: #fbcfa5 solid 2px;
+    /* border-center: #fbcfa5 solid 1px; */
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.butBGlight {
+    min-width: 60px;
+    max-width: 400px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 26px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background: url(images/buttonbgLight1.jpg) repeat-x;
+    border-left: #f6e2bf solid 2px;
+    border-right: #f6e2bf solid 2px;
+    /* border-center: #f6e2bf solid 1px; */
+    text-decoration: none;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+#secDiv {
+    border-radius: 5px 5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+    -webkit-box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+    -moz-box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+    font-family: Calibri, Tahoma, Geneva, sans-serif;
+    position: absolute;
+    left: 1em;
+    top: 2em;
+    z-index: 99;
+    font-size: 13px;
+    margin-left: 0;
+    width: 350px;
+    padding: 0.5em 0.8em 0.8em 2em;
+    background: #9FDAEE;
+    border: 1px solid #2BB0D7;
+    vertical-align: text-top;
+}
+body.modal-open div.modal-backdrop {
+    z-index: 0;
+}
+ul.arrow {
+    padding-left: 0px;
+}
+
+ul.arrow li {
+    background: url(/images/arrow-new.png)no-repeat 5px 5px;
+    list-style: none;
+    font-size: 13px;
+    line-height: 14px;
+    padding: 0px 0 0px 20px;
+}
+
+h4 {
+    font-size: 16px;
+}
+
+.form-group {
+    padding: 10px;
+}
+
+.bs-bread {
+    margin-top: 20px;
+    box-shadow: 0px 1px 2px 0px rgba(0,0,0,0.2), 0px 0px 1px 0px rgba(0,0,0,0.2);
+}
+
+.custom_block .row {
+    margin: 10px 0px;
+}
+
+.custom_block .btn-xs, .custom_block .btn-group-xs > .btn {
+    font-size: 16px;
+    font-weight: bold;
+    width: 42px;
+    height: 30px;
+}
+
+.custom_block {
+    border-radius: 4px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.2), 0 0 1px 0 rgba(0, 0, 0, 0.2) !important;
+    background-color: #FFFFFF !important;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+.custom_block h2 {
+    font-size: 19px;
+    color: #318cd3;
+    font-weight: 300;
+    margin: 0;
+    padding-bottom: 5px;
+}
+
+.custom_block {
+    font-size: 14px;
+    line-height: 28px;
+    overflow: hidden;
+    margin: 30px 0;
+}
+
+.custom_block h3 {
+    font-size: 18px;
+    font-weight: bold;
+    height: 38px;
+    line-height: 34px;
+    margin: 10px 0 5px 0;
+    color: #125E98;
+    padding: 0 0 0 0;
+    border-bottom: 1px solid #eee;
+}
+
+.custom_block .show-grid h3 {
+    border: 1px solid #e7e7e7;
+    font-size: 15px;
+    font-weight: normal;
+    height: 38px;
+    color: #000;
+    line-height: 34px;
+    margin: 12px 0 15px;
+    padding: 0 0 0 4px;
+}
+
+a.btn-default {
+    color: #000 !important;
+    padding: 8px 15px;
+}
+
+.question-subpanel {
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+.question-subpanel a.btn-default {
+    margin-right: 5px;
+}
+
+.question-subpanel a.btn-default:last-of-type {
+    margin-right: 0px;
+}
+
+.answer_block {
+    display: none;
+}
+
+.answer_block#answerLink1 {
+    display: block;
+}
+
+.attempt-panel {
+    margin-top: 30px;
+}
+
+.attempt {
+    width: 20px;
+    height: 20px;
+    margin: 3px 10px 10px;
+    border: none;
+    color: #fff;
+    float: left;
+}
+
+.attempt-content {
+    float: left;
+    padding-top: 2px;
+}
+
+.attempt-content span {
+    color: #fff;
+    font-size: 16px;
+}
+
+.attempted {
+    background-color: #55a417;
+    color: #fff !important;
+    padding: 8px 15px;
+}
+
+.not-attempted {
+    background-color: #ff0000;
+    color: #fff !important;
+    padding: 8px 15px;
+}
+
+.to-be-reviewed {
+    background-color: #f47b04;
+    color: #fff !important;
+    padding: 8px 15px;
+}
+
+.to-be-reviewed {
+    background-color: #f47b04;
+}
+
+.not-viewed {
+    background-color: #fff;
+    padding: 8px 15px;
+}
+
+.instruction-panel {
+    margin-top: 30px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.answer-block-radio input[type=checkbox], .answer-block-radio input[type=radio] {
+    margin-top: 9px;
+}
+
+.wrapper {
+    position: static;
+}
+
+.show_overlay {
+    text-align: left;
+}
+
+@media only screen and (min-width: 768px) {
+    .show_overlay {
+        text-align:right;
+    }
+}

@@ -1,0 +1,573 @@
+.u-unbold b {
+    font-weight: normal !important;
+}
+.nav-tabs>li.active a, .nav-tabs>li.active a:focus, .nav-tabs>li.active a:hover {
+    color: #555;
+    cursor: default;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-bottom-color: transparent;
+    padding: 7px 14px;
+}
+.nav-tabs li a {
+    padding: 7px 14px;
+}
+#alertDiv {
+    width: 400px;
+    /* For centering it on the screen */
+    height: 150px;
+    /* The height of the login box */
+    position: absolute;
+    top: 200px;
+    left: 300px;
+    padding: 70px;
+    background-color: #4D8CCA;
+    /* Login Box background color. */
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 16px;
+    border: solid #000000 2px;
+    /* Makes a black border around the login box */
+    z-index: 999;
+    /* Makes it on top of everything else */
+    font-family: arial;
+    /* Sets the font */
+    display: none;
+    /* Makes it hidden at first. Very Important.*/
+}
+.red {
+    color: red;
+    font-size: 8pt;
+}
+.blue {
+    color: blue;
+    font-size: 8pt;
+}
+.show_overlay {
+    font-size: 12pt;
+    display: block;
+    top: 80;
+    left: 60%;
+    width: 200;
+    height: 30;
+    z-index: 1001;
+    -moz-opacity: 0.8;
+    opacity: .80;
+    filter: alpha(opacity=80);
+}
+.black_overlay {
+    font-size: 8pt;
+    display: none;
+    position: absolute;
+    top: 0%;
+    left: 51%;
+    width: 220;
+    height: 150;
+    /*background-color: black;*/
+    z-index: 1001;
+    -moz-opacity: 0.8;
+    opacity: .80;
+    filter: alpha(opacity=80);
+}
+.butBG {
+    min-width: 60px;
+    max-width: 400px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 26px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background: url(images/buttonbg1.jpg) repeat-x;
+    border-left: #fbcfa5 solid 2px;
+    border-right: #fbcfa5 solid 2px;
+    border-center: #fbcfa5 solid 1px;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.butMBG {
+    min-width: 60px;
+    max-width: 400px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 26px;
+    line-height: 20px;
+    text-align: center;
+    color: #f47b04;
+    background: url(images/buttonbg1.jpg) repeat-x;
+    border-left: #fbcfa5 solid 2px;
+    border-right: #fbcfa5 solid 2px;
+    border-center: #fbcfa5 solid 1px;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.butBGlight {
+    min-width: 60px;
+    max-width: 400px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 26px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background: url(images/buttonbgLight1.jpg) repeat-x;
+    border-left: #f6e2bf solid 2px;
+    border-right: #f6e2bf solid 2px;
+    border-center: #f6e2bf solid 1px;
+    text-decoration: none;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+#secDiv {
+    border-radius: 5px 5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+    -webkit-box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+    -moz-box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+    font-family: Calibri, Tahoma, Geneva, sans-serif;
+    position: absolute;
+    left: 1em;
+    top: 2em;
+    z-index: 99;
+    font-size: 13px;
+    margin-left: 0;
+    width: 350px;
+    padding: 0.5em 0.8em 0.8em 2em;
+    background: #9FDAEE;
+    border: 1px solid #2BB0D7;
+    vertical-align: text-top;
+}        
+body.modal-open div.modal-backdrop {
+    z-index: 0;
+}
+ul.arrow {
+    padding-left: 0px;
+}
+ul.arrow li {
+    background: url(/images/arrow-new.png)no-repeat 5px 5px;
+    list-style: none;
+    font-size: 13px;
+    line-height: 14px;
+    padding: 0px 0 0px 20px;
+}
+h4 {
+    font-size: 16px;
+}
+.form-group {
+    padding: 10px;
+}
+.bs-bread {
+    margin-top: 20px;
+    box-shadow: 0px 1px 2px 0px rgba(0,0,0,0.2), 0px 0px 1px 0px rgba(0,0,0,0.2);
+}
+.custom_block .row {
+    margin: 10px 0px;
+}
+.custom_block .btn-xs, .custom_block .btn-group-xs > .btn {
+    font-size: 16px;
+    font-weight: bold;
+    width: 42px;
+    height: 30px;
+}
+.custom_block {
+    border-radius: 4px;
+    /* box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.2), 0 0 1px 0 rgba(0, 0, 0, 0.2) !important; */
+    background-color: #FFFFFF !important;
+    margin-bottom: 30px;
+    /* padding: 10px; */
+}
+.custom_block h2 {
+    font-size: 19px;
+    color: #318cd3;
+    font-weight: 300;
+    margin: 0;
+    padding-bottom: 5px;
+}
+.custom_block {
+    font-size: 14px;
+    line-height: 28px;
+    overflow: hidden;
+    margin:5px 0;
+}
+.custom_block h3 {
+    font-size: 18px;
+    font-weight: bold;
+    height: 38px;
+    line-height: 34px;
+    margin: 10px 0 5px 0;
+    color: #f0303d;
+    padding: 0 0 0 0;
+    border-bottom: 1px solid #eee;
+}
+.custom_block .show-grid h3 {
+    border: 1px solid #e7e7e7;
+    font-size: 15px;
+    font-weight: normal;
+    height: 38px;
+    color: #000;
+    line-height: 34px;
+    margin: 12px 0 15px;
+    padding: 0 0 0 4px;
+}
+a.btn-default {
+    color: #000 !important;
+    padding: 8px 15px;
+}
+.question-subpanel {
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-top:20px;
+    
+}
+.question-subpanel a.btn-default {
+    margin-right: 5px;
+}
+.question-subpanel a.btn-default:last-of-type {
+    margin-right: 0px;
+}
+/*.answer_block {
+    display: none;
+}
+.answer_block#answerLink1 {
+    display: block;
+}*/
+.attempt-panel {
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ececed;
+}
+.instruction{}
+.attempt {
+    width: 22px;
+    height: 22px;
+    margin: 3px 5px 5px;
+    border: none;
+    color: #fff;
+    float: left;
+}
+
+.attempt-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two columns */
+  gap:5px 10px; /* row gap / column gap */
+  max-width: 400px; /* optional: to control size */
+}
+
+.attempt-content{margin-top: 5px;}
+.attempt-content span {
+    color: #333;
+    font-size: 13px;
+}
+.attempted {
+    background-color: #3C9F06;
+    color: #fff !important;
+    border-radius: 5px;
+}
+.not-attempted {
+    background-color: #FD9631;
+    color: #fff !important;
+    border-radius: 5px;
+}
+.to-be-reviewed {
+    background-color: #287dcc;
+    color: #fff !important;
+    border-radius: 5px;
+}
+.not-viewed {
+    background-color: #A8ADB3;
+    border-radius: 5px;
+}
+.to-be-reviewed-evaluation {
+    background-color: #287dcc; 
+    border-radius: 5px;
+    position: relative;
+}
+.instruction-panel {
+    margin-top: 30px;
+    padding-left: 10px;
+    padding-right: 10px;
+    min-height: 320px;
+}
+.answer-block-radio input[type=checkbox], .answer-block-radio input[type=radio] {
+    margin-top: 9px;
+}
+.wrapper {
+    position: static;
+}
+.btncolor{
+    background-color:#ee1b24;
+    border-color:#ee1b24;
+    color:#fff;
+}
+.btncolor:hover{
+    color: #fff;
+    background-color: #000;
+    border-color: #000;
+}
+.btnclear{
+    color: #fff;
+    background-color: #000;
+    border-color: #000;
+}
+.btnclear:hover{
+    color: #fff;
+    background-color: #878585;
+    border-color: #878585;
+}
+.btn-default{
+    background-color:#A8ADB3 !important;
+}    
+/* .btn-block {
+    display: block !important;
+    width: 100%;
+}     */
+.show_overlay {
+    text-align: left;
+}
+
+@media only screen and (max-width: 479px) {
+    .answer-block-radio .radio{        
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin-bottom: 0px}
+        .row {
+            margin-right: 0px!important;
+            margin-left: -10px!important;
+}
+.answer-sheet-header{font-size: 18px!important;padding: 6px 0!important;}
+/* .custom_block{padding: 0px!important;} */
+.instruction-panel{margin-top:10px!important;}
+.answer-select span{width: 78%!important;}
+.question-subpanel a.btn-default, .question-subpanel a.attempted, .question-subpanel a.not-attempted, .question-subpanel a.to-be-reviewed, .question-subpanel a.to-be-reviewed-evaluation{width: 37px!important;height: 37px!important;}
+.col-md-6.mb-5 {
+    margin-bottom: 15px!important;
+}
+        /* .question-btn{width: auto!important;padding:0px!important} */   
+}
+@media only screen and (min-width: 479px) and (max-width: 1024px)  {.block-left-section .col-md-9{width: 100%;}}
+@media only screen and (min-width: 768px) {
+    .show_overlay {
+        text-align:right;
+    }
+}
+.swal-button--confirm {
+    background-color: #f0303d;
+    color: #fff;
+    border: none;
+    box-shadow: none;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 24px;
+    margin: 0;
+    cursor: pointer;
+}
+.swal-button--confirm:not([disabled]):hover {
+    background-color: #000;
+}
+.content-wrapper{
+    min-height: auto;
+}
+/* Sidebar Question Panel */
+.question-subpanel {
+    margin: 0px 0px 15px 15px;
+    /*display: grid;
+    grid-template-columns: repeat(5, 1fr);  5 per row like screenshot */
+    /*gap: 12px;  spacing between boxes */
+    float: left;
+height: 260px;overflow-y:scroll;scrollbar-width:thin;
+	
+}
+.question-subpanel a{float: left;margin: 5px!important;}
+
+.question-subpanel a.btn-default,
+.question-subpanel a.attempted,
+.question-subpanel a.not-attempted,
+.question-subpanel a.to-be-reviewed,
+.question-subpanel a.to-be-reviewed-evaluation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;       /* box width */
+    height: 45px;      /* box height */
+    font-size: 16px;   /* number size */
+    font-weight: 600;
+    border-radius: 5px;
+    /* box-shadow: 0 1px 3px rgba(0,0,0,0.15); */
+    margin: 0; /* remove old margins */
+    border: none;
+}
+
+/* Ensure different states keep same size but just change color */
+.question-subpanel a.btn-default { background-color: #A8ADB3 !important; color: #fff; }
+.question-subpanel a.attempted { background-color: #3C9F06 !important; color: #fff; }
+.question-subpanel a.not-attempted { background-color: #FD9631 !important; color: #fff; }
+.question-subpanel a.to-be-reviewed { background-color: #287dcc !important; color: #fff; }
+.question-subpanel a.to-be-reviewed-evaluation { background-color: #287dcc !important; color: #fff; }
+.btn-success {background-color:#389008!important; border-color:#389008!important;}
+/* Answer Sheet Header */
+.answer-sheet-header {
+    background: #ee1c25;
+    color: #fff;
+    font-weight: normal;
+    text-align: center;
+    padding: 10px 0;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.sidebar {
+   background-color: #ececed;
+  border-radius: 5px;
+  margin-bottom: 25px;
+}
+.point
+{background: #55d60d;
+    border-radius: 100%;
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    z-index: 3;
+    bottom: 3px;
+    right: 3px;
+}
+.instraction
+{   padding: 15px;
+    font-size: 15px;
+}
+.instraction-popup{color: #1f72d1;}
+.instraction-popup:hover {
+    text-decoration: none;
+    color: #ee1c24;
+}
+.form-check-input:focus{ background-color: #ee1c24;}
+.custom_block.answer_block h4{font-size: 16px;background: none; margin: 0px 0px 10px 0px;padding: 0px;font-weight: 500;line-height: 24px;}
+.success-btn{width: 91%;
+    font-size: 18px;
+    color: #ffffff;
+    background: #3aa101;
+    margin: 0px 15px 25px 15px;
+    border-radius: 3px;
+}
+/* .answer-block-radio .radio{width: 48%;float: left;margin-right: 2%;margin-top: 10px!important;min-height: 50px;height: 40px;} */
+.question-left-side{position: relative;}
+.question-btn{position: fixed;
+    bottom: 0px;
+    width: 74%;
+    background: #ececed;
+    padding: 20px;
+    border: 0px;
+    border-radius: 0px;
+    margin-bottom: 0px;
+}
+.answer-block-radio label{width: 90%;float: left;}
+.question-option{float: left;font-weight: normal!important;}
+.answer-block-radio span{float: left;margin: 0px 5px 0px 7px;font-weight: 500;line-height: 34px;}
+.answer-block-radio input{margin-top: 10px;}
+span.question-option{line-height: 22px; margin-top: 5px;}
+.question-img img{width:100%; height:auto; border:1px solid #ccc;margin: 10px 0px;}
+.dds{width: 45%; float: left; vertical-align: top;min-height: 155px;margin-top: 10px;}
+/* .answer-block-radio .radio .question-images{width: 70%;margin-top: 10px;margin-left: 10px;} */
+.block-left-section{
+    min-height: 380px;
+    overflow: auto;
+    margin-bottom: 70px;
+}
+/* input[type=checkbox]:focus, input[type=button]:focus,input[type=radio]:focus {
+    outline: none!important;
+    outline-offset: -2px;
+} */
+input[type=checkbox]:focus, input[type=button]:focus {
+    outline: none!important;
+    outline-offset: -2px;
+}
+.right-popup{position: absolute;top: 20px;right: 20px;}
+
+.answer-select input[type="radio"] {
+	opacity: 0; 
+	position: absolute;
+    height: 34px;
+    width: 34px;
+    cursor: pointer;
+}
+.answer-select input[type="radio"] + span {
+	color: #333333;
+	border-radius: 50%;
+	padding: 5px 10px;
+	transition: all 0.4s;
+	-webkit-transition: all 0.4s;
+	height:34px;
+	width:34px;
+    display: block;
+    text-align: center;
+}
+
+input[type="radio"]:checked + span.ans1 {
+	color: #ffffff;
+  background-color:#3d9f05;
+}
+
+.show-value{display: inline-block;
+    float: left;
+    margin-right: 5px;
+}
+.select-ans {
+    border: 2px solid #d5d4d4;
+}
+.answer-select span {
+    font-size: 14px;
+    line-height: 20px;
+    width: 85%;
+    margin-bottom: 10px;
+}
+input[type=radio] {
+    box-sizing: border-box;
+    padding: 0;
+}
+
+input[type="radio"]:checked + span.select-ans {
+    color: #ffffff;
+    background-color: #3d9f05;
+}
+.question-img-select{width: auto;float: left;margin-left: 60px; clear: both;}
+.question-img-select img{border: 1px solid #e2e1e1;}
+.btn.focus, .btn:focus, .btn:hover{color: #ffffff!important;}
+
+/* MOBILE — hide sidebar */
+@media (max-width: 1024px) {
+    #right-sidebar {
+        display: none !important;
+    }
+    .question-btn {
+        position: fixed;
+        bottom: 0px;
+        width: 100%;
+        background: #ececed;
+        padding: 10px;
+        border: 0px;
+        border-radius: 0px;
+        margin-bottom: 0px;
+    }
+}
+
+/* DESKTOP — show sidebar */
+@media (min-width: 1025px) {
+    #right-sidebar {
+        display: block !important;
+    }
+}
+div#results{position: relative;left: -160px;}
+#captured {
+    position: absolute;
+    top: auto!important;
+    left: auto!important;
+    border-radius: 10px;
+    display: initial!important;
+    z-index: 5;
+}
+.logo{margin-left: 15px;}
+.Language .form-check-inline{margin-right: 10px;}
+#myForm{background: #ffffff;}
+.Language .form-check{padding-left:10px}
+ 
